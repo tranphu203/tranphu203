@@ -95,48 +95,11 @@
 
 ### 🚀 Featured Projects · Dự án tiêu biểu
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🗂️ <a href="https://github.com/tranphu203/todoapp">Full-Stack Smart Todo Platform</a></h4>
-      <p>
-        <strong>EN:</strong> Full-stack task &amp; workspace platform featuring JWT &amp; Google Sign-In, OpenAI assistant, group chat, Cloudinary avatar uploads, automated emails, and an admin dashboard.
-      </p>
-      <p>
-        <strong>VI:</strong> Ứng dụng quản lý công việc full-stack tích hợp đăng nhập Google &amp; JWT, trợ lý AI (OpenAI), trò chuyện nhóm, tải ảnh Cloudinary, gửi email tự động và bảng điều khiển quản trị.
-      </p>
-      <p>
-        <code>React 19</code> <code>Vite</code> <code>Node.js</code> <code>Express 5</code> <code>MongoDB</code> <code>JWT</code> <code>OpenAI API</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏮 <a href="https://github.com/tranphu203/coffee-story">Phố Hội Lantern Coffee</a></h4>
-      <p>
-        <strong>EN:</strong> Interactive 4-scene 2.5D parallax storytelling microsite capturing Hoi An's night lanterns, Hoai River flower boats, and traditional salt coffee craftsmanship.
-      </p>
-      <p>
-        <strong>VI:</strong> Microsite kể chuyện cuộn parallax 2.5D gồm 4 phân cảnh tái hiện phố đèn lồng Hội An về đêm, sông Hoài thả hoa đăng và không gian quầy cà phê muối.
-      </p>
-      <p>
-        <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code> <code>2.5D Parallax</code> <code>Storytelling UI</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>🌡️ <a href="https://github.com/tranphu203/s22-ultra-thermal">Galaxy S22 Ultra — Thermal &amp; FPS Simulator</a></h4>
-      <p>
-        <strong>EN:</strong> Interactive browser-based hardware simulator modeling temperature dynamics, thermal throttling thresholds, FPS stability, and heavy workload stress on the Samsung Galaxy S22 Ultra.
-      </p>
-      <p>
-        <strong>VI:</strong> Trình mô phỏng trực quan trên trình duyệt về biến thiên nhiệt độ, ngưỡng giảm xung nhiệt (thermal throttling), độ ổn định FPS và tải phần cứng trên Samsung Galaxy S22 Ultra.
-      </p>
-      <p>
-        <code>HTML5</code> <code>CSS3</code> <code>Vanilla JS</code> <code>Interactive Simulation</code> <code>Data Visualization</code>
-      </p>
-    </td>
-  </tr>
-</table>
+| Project · Dự án | Highlights · Tóm tắt | Stack |
+| :--- | :--- | :--- |
+| **[🗂️ Smart Todo Platform](https://github.com/tranphu203/todoapp)** | Full-stack task app with Google OAuth, AI assistant & group chat.<br><sub>Ứng dụng quản lý công việc tích hợp Google OAuth, trợ lý AI & chat nhóm.</sub> | `React` `Node.js` `Express` `MongoDB` |
+| **[🏮 Phố Hội Lantern Coffee](https://github.com/tranphu203/coffee-story)** | Interactive 2.5D parallax storytelling microsite of Hoi An at night.<br><sub>Microsite kể chuyện parallax 2.5D phố đèn lồng Hội An về đêm.</sub> | `JavaScript` `HTML5` `CSS3` |
+| **[🌡️ S22 Ultra Thermal Sim](https://github.com/tranphu203/s22-ultra-thermal)** | Browser simulator for device temperature, thermal throttling & FPS.<br><sub>Mô phỏng trực quan nhiệt độ, giảm xung nhiệt & FPS trên trình duyệt.</sub> | `HTML5` `CSS3` `Vanilla JS` |
 
 ---
 
