@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Trần Hoàng Phú — Software Engineering Student &amp; Web Developer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131c31"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="85%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="15%" cy="90%" r="46%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="56%" cy="88%" r="28%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.2"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.45"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="338" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#bg-dark)"/>
+    <rect x="1" y="1" width="1198" height="338" fill="url(#grid-dark)"/>
+    <rect x="1" y="1" width="1198" height="338" fill="url(#glow-cyan)"/>
+    <rect x="1" y="1" width="1198" height="338" fill="url(#glow-indigo)"/>
+    <rect x="1" y="1" width="1198" height="338" fill="url(#glow-amber)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Status Pill -->
+  <rect x="56" y="42" width="494" height="32" rx="16" fill="#0f172a" stroke="#1e3a5f" stroke-width="1"/>
+  <circle cx="75" cy="58" r="4.5" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="90" y="62.5" fill="#93c5fd" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.7">OPEN TO INTERNSHIPS &amp; COLLABORATION  •  SẴN SÀNG HỢP TÁC</text>
+
+  <!-- Main Identity -->
+  <text x="56" y="132" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Trần Hoàng Phú</text>
+  <rect x="424" y="101" width="136" height="32" rx="8" fill="#0c243c" stroke="#1e4976" stroke-width="1"/>
+  <text x="492" y="122" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600">@tranphu203</text>
+
+  <!-- Bilingual Subtitles -->
+  <text x="56" y="176" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">Software Engineering Student  •  Full-Stack &amp; Interactive Web</text>
+  <text x="56" y="206" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Sinh viên Kỹ thuật Phần mềm  •  Phát triển ứng dụng Web hiện đại</text>
+
+  <!-- Accent Divider -->
+  <rect x="56" y="232" width="520" height="2" rx="1" fill="url(#accent-line)"/>
+
+  <!-- Quick Stack Chips -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="56" y="258" width="112" height="32" rx="10" fill="#111c33" stroke="#233554" stroke-width="1"/>
+    <text x="112" y="278.5" text-anchor="middle" fill="#7dd3fc">React &amp; Vite</text>
+
+    <rect x="178" y="258" width="144" height="32" rx="10" fill="#111c33" stroke="#233554" stroke-width="1"/>
+    <text x="250" y="278.5" text-anchor="middle" fill="#86efac">Node.js &amp; Express</text>
+
+    <rect x="332" y="258" width="96" height="32" rx="10" fill="#111c33" stroke="#233554" stroke-width="1"/>
+    <text x="380" y="278.5" text-anchor="middle" fill="#a5b4fc">MongoDB</text>
+
+    <rect x="438" y="258" width="128" height="32" rx="10" fill="#111c33" stroke="#233554" stroke-width="1"/>
+    <text x="502" y="278.5" text-anchor="middle" fill="#fcd34d">JavaScript ES6+</text>
+  </g>
+
+  <!-- Floating Code Window Card -->
+  <g>
+    <rect x="644" y="42" width="500" height="256" rx="14" fill="#070b14" stroke="#24324a" stroke-width="1.2"/>
+    <path d="M 644 78 L 1144 78" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="666" cy="60" r="5" fill="#ef4444"/>
+    <circle cx="684" cy="60" r="5" fill="#f59e0b"/>
+    <circle cx="702" cy="60" r="5" fill="#22c55e"/>
+    <text x="894" y="64" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12">developer.ts</text>
+
+    <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="13.5">
+      <text x="664" y="108" fill="#475569">1</text>
+      <text x="690" y="108"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#38bdf8">profile</tspan><tspan fill="#e2e8f0"> = {</tspan></text>
+
+      <text x="664" y="134" fill="#475569">2</text>
+      <text x="690" y="134"><tspan fill="#94a3b8">  name:</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#86efac">&quot;Trần Hoàng Phú&quot;</tspan><tspan fill="#94a3b8">,</tspan></text>
+
+      <text x="664" y="160" fill="#475569">3</text>
+      <text x="690" y="160"><tspan fill="#94a3b8">  role:</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#86efac">&quot;SE Student &amp; Web Dev&quot;</tspan><tspan fill="#94a3b8">,</tspan></text>
+
+      <text x="664" y="186" fill="#475569">4</text>
+      <text x="690" y="186"><tspan fill="#94a3b8">  stack:</tspan><tspan fill="#e2e8f0"> [</tspan><tspan fill="#fcd34d">&quot;React&quot;</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">&quot;Node&quot;</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fcd34d">&quot;MongoDB&quot;</tspan><tspan fill="#e2e8f0">],</tspan></text>
+
+      <text x="664" y="212" fill="#475569">5</text>
+      <text x="690" y="212"><tspan fill="#94a3b8">  focus:</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#86efac">&quot;Clean Code &amp; Smooth UX&quot;</tspan><tspan fill="#94a3b8">,</tspan></text>
+
+      <text x="664" y="238" fill="#475569">6</text>
+      <text x="690" y="238"><tspan fill="#94a3b8">  motto:</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#7dd3fc">&quot;Learn deeply, build well.&quot;</tspan></text>
+
+      <text x="664" y="264" fill="#475569">7</text>
+      <text x="690" y="264" fill="#e2e8f0">};</text>
+    </g>
+  </g>
+</svg>

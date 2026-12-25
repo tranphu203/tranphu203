@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Thanks for visiting my profile — @tranphu203">
+  <defs>
+    <linearGradient id="footer-bg-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="footer-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0284c7"/>
+      <stop offset="70%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="70" rx="14" fill="url(#footer-bg-light)" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="260" y="1" width="680" height="2" fill="url(#footer-bar-light)"/>
+  <text x="600" y="42" text-anchor="middle" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">
+    Thanks for visiting my profile!  •  Cảm ơn bạn đã ghé thăm hồ sơ của mình!  —  <tspan fill="#0284c7" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-weight="700">@tranphu203</tspan>
+  </text>
+</svg>
