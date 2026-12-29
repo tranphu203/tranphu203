@@ -73,18 +73,20 @@
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose">
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
   <img src="https://img.shields.io/badge/REST_API-0284C7?style=for-the-badge" alt="REST API">
 </p>
 
-**Integrations & Workflow**
+**Integrations, Testing & Workflow**
 
 <p>
+  <img src="https://img.shields.io/badge/VietQR_NAPAS-1A73E8?style=for-the-badge" alt="VietQR / NAPAS">
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API">
   <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google OAuth">
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary">
+  <img src="https://img.shields.io/badge/Node_Test_Runner-2EA043?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node Test Runner">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint">
@@ -97,6 +99,7 @@
 
 | Project · Dự án | Highlights · Tóm tắt | Stack |
 | :--- | :--- | :--- |
+| **[🛒 Chợ Đồ Cũ Marketplace](https://github.com/tranphu203/cho-do-cu)** | C2C secondhand marketplace with dynamic VietQR, auto-reconciliation, 24h deals & AI assistant (134 tests).<br><sub>Sàn mua bán đồ cũ C2C tích hợp VietQR động, tự động đối soát, thương lượng giá 24h & trợ lý AI.</sub> | `Node.js 22` `Express` `SQLite` `VietQR` |
 | **[🗂️ Smart Todo Platform](https://github.com/tranphu203/todoapp)** | Full-stack task app with Google OAuth, AI assistant & group chat.<br><sub>Ứng dụng quản lý công việc tích hợp Google OAuth, trợ lý AI & chat nhóm.</sub> | `React` `Node.js` `Express` `MongoDB` |
 | **[🏮 Phố Hội Lantern Coffee](https://github.com/tranphu203/coffee-story)** | Interactive 2.5D parallax storytelling microsite of Hoi An at night.<br><sub>Microsite kể chuyện parallax 2.5D phố đèn lồng Hội An về đêm.</sub> | `JavaScript` `HTML5` `CSS3` |
 | **[🌡️ S22 Ultra Thermal Sim](https://github.com/tranphu203/s22-ultra-thermal)** | Browser simulator for device temperature, thermal throttling & FPS.<br><sub>Mô phỏng trực quan nhiệt độ, giảm xung nhiệt & FPS trên trình duyệt.</sub> | `HTML5` `CSS3` `Vanilla JS` |
